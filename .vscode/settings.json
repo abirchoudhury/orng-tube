@@ -1,0 +1,15 @@
+{
+  "dart.analysisExcludedFolders": [
+    "flutter"
+  ],
+  "files.exclude": {
+    "flutter/**": true
+  },
+  "search.exclude": {
+    "flutter/**": true
+  },
+  "files.watcherExclude": {
+    "flutter/**": true
+  },
+  "dart.flutterSdkPath": "./flutter"
+}
